@@ -474,6 +474,13 @@ hr {
   border-top: 1px solid $border-color;
 }
 
+.works-cited p {
+  margin: 0;
+  padding-left: 0.5in;
+  text-indent: -0.5in;
+  line-height: 2;
+}
+
 @media (max-width: 991px) {
   .nav-link {
     margin-left: 0;
