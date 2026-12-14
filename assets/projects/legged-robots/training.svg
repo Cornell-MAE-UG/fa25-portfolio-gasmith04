@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Payload randomization and privileged critic training</title>
+<desc id="desc">A payload randomizer feeds a MuJoCo Go2 simulation. The actor receives 48 noisy observations and returns smoothed joint targets. The critic receives 56 observations including payload, height, and velocity, and supports PPO training only.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#52514e"/></marker></defs>
+<rect width="1000" height="340" rx="12" fill="#fafaf8"/>
+<g stroke="#52514e" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M180 180H225"/><path d="M435 140H485"/><path d="M435 230H485"/><path d="M680 140H735"/><path d="M680 230H735"/>
+<path d="M835 95V40H330V100"/><path d="M835 210V185" stroke-dasharray="5 4"/>
+</g>
+<g stroke-width="1.5">
+<rect x="15" y="125" width="165" height="115" rx="7" fill="#fce8de" stroke="#ba4d24"/>
+<rect x="225" y="100" width="210" height="180" rx="7" fill="#e1f4ec" stroke="#16835e"/>
+<rect x="485" y="105" width="195" height="70" rx="7" fill="#eeefec" stroke="#777872"/>
+<rect x="485" y="200" width="195" height="70" rx="7" fill="#eeefec" stroke="#777872"/>
+<rect x="735" y="95" width="245" height="90" rx="7" fill="#e1edfc" stroke="#2863a8"/>
+<rect x="735" y="210" width="245" height="70" rx="7" fill="#e1edfc" stroke="#2863a8"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="18" fill="#252623" text-anchor="middle">
+<text x="98" y="157"><tspan x="98">Payload randomizer</tspan><tspan x="98" dy="27">0–9 kg</tspan><tspan x="98" dy="25">Random COM</tspan></text>
+<text x="330" y="130"><tspan x="330">MuJoCo Go2</tspan><tspan x="330" dy="27">PD at 200 Hz</tspan><tspan x="330" dy="25">Kp = 20, Kd = 0.5</tspan><tspan x="330" dy="25">10–20 ms delay</tspan><tspan x="330" dy="25">Random friction,</tspan><tspan x="330" dy="23">masses, gains</tspan></text>
+<text x="582" y="133"><tspan x="582">Actor observations (48)</tspan><tspan x="582" dy="25">+ sensor noise</tspan></text>
+<text x="582" y="228"><tspan x="582">Critic observations (56)</tspan><tspan x="582" dy="25">+ payload, height, velocity</tspan></text>
+<text x="857" y="129"><tspan x="857">Actor (MLP)</tspan><tspan x="857" dy="26">Memoryless, 50 Hz</tspan></text>
+<text x="857" y="238"><tspan x="857">Critic (MLP)</tspan><tspan x="857" dy="25">Training only</tspan></text>
+<text x="580" y="29" font-size="16">Smoothed joint targets</text><text x="905" y="201" font-size="15">PPO</text>
+</g></svg>

@@ -7,3 +7,19 @@ $color_scheme: '{{ site.color_scheme }}';
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 @import "custom";
+
+// Native report content for the Go2 project.
+.robot-report {
+  h2 { margin-top: 2.2rem; scroll-margin-top: 1.5rem; }
+  .robot-report-download { display: inline-block; padding: .65rem 1rem; border: 1px solid currentColor; border-radius: .4rem; }
+  .robot-report-figure { margin: 2rem 0; }
+  .robot-report-video { position: relative; width: 100%; aspect-ratio: 16 / 9; }
+  .robot-report-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .robot-report-figure img { display: block; width: 100%; height: auto; }
+  .robot-report-figure img[src*="go2_payload"] { max-width: 560px; margin: 0 auto; }
+  figcaption, .robot-report-note { margin-top: .75rem; font-size: .9rem; line-height: 1.55; }
+  .robot-report-table { overflow-x: auto; margin: 1rem 0; }
+  table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: .9rem; }
+  th, td { padding: .7rem; text-align: left; border-bottom: 1px solid #d9d9d4; }
+  thead { background: #f3f3ef; }
+}
