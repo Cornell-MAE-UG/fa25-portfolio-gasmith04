@@ -23,3 +23,10 @@ $color_scheme: '{{ site.color_scheme }}';
   th, td { padding: .7rem; text-align: left; border-bottom: 1px solid #d9d9d4; }
   thead { background: #f3f3ef; }
 }
+
+.turbine-project {
+  h2 { margin-top: 2rem; }
+  figure { margin: 2rem 0; }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: .75rem; font-size: .9rem; line-height: 1.55; }
+}
